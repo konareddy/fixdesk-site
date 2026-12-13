@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How EagleDesk works – understand, fix, prove, promote</title>
+<link rel="canonical" href="https://eagledeskai.com/product.html">
+<meta name="description" content="How EagleDesk works: the AI reads your Salesforce org read-only and explains the root cause, proposes a fix you review block by block, validates and deploys with a backup, runs tests in every org and produces evidence for QA and UAT.">
+<meta property="og:title" content="How EagleDesk works">
+<meta property="og:image" content="https://eagledeskai.com/assets/eagledesk-og.png">
+<!--@head-->
+<link rel="icon" href="assets/eagledesk.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+<link rel="stylesheet" href="style.css?v=20261213h">
+<!-- Visitor stats: GoatCounter (no cookies, no personal data) - pages, referrers, ad campaigns (utm_*), download clicks -->
+<script src="source.js?v=20261110"></script>
+<!-- Google Ads conversion tag: loads only after the visitor accepts the cookie banner (consent.js) -->
+<script src="consent.js?v=20261113"></script>
+<script data-goatcounter="https://eagledesk.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<!--/@head-->
+</head>
+<body>
+<!--@header-->
+<header class="nav"><div class="wrap">
+  <a class="logo" href="./"><svg xmlns="http://www.w3.org/2000/svg" viewBox="146 236 516 263" role="img" aria-label="EagleDesk"><g><path fill="var(--eagle-deep)" fill-rule="evenodd" d="M150,240 L472,240 C522,240 566,262 592,298 C624,302 650,324 655,354 C658,374 653,390 647,402 C641,386 626,373 604,371 C574,368 545,378 529,398 C514,418 508,450 512,482 L412,362 C398,344 384,334 362,330 L262,314 C220,306 182,282 150,240 Z M428,276 L570,306 C556,307 546,311 540,317 C531,327 513,328 501,322 C492,317 487,309 483,302 Z"/><path fill="var(--eagle-deep)" d="M212,330 L344,350 C364,353 378,360 390,374 L413,400 L300,400 C264,388 236,362 212,330 Z"/><path fill="var(--eagle-light)" d="M302,425 L428,425 L490,495 Z"/></g></svg><span>Eagle<b>Desk</b><i class="logo-ai">AI</i><small>by Cloudeation</small></span></a>
+  <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu">Menu</button>
+  <nav id="navMenu"><a href="product.html" aria-current="page">Product</a><a href="pricing.html">Pricing</a><a href="demo.html">Demo</a><a href="security.html">Security</a><a href="faq.html">FAQ</a><a href="support.html">Support</a>
+    <a class="btn small" href="download.html" data-goatcounter-click="download-nav" data-goatcounter-title="Download (menu)">Download</a>
+    <a class="btn primary small" href="https://try.eagledeskai.com/" data-goatcounter-click="try-nav" data-goatcounter-title="Try it free (menu)">Try it free</a>
+  </nav>
+</div></header>
+<!--/@header-->
+
+<section class="page-head"><div class="wrap">
+  <span class="label">Product</span>
+  <h1>One desk for the whole story – from <em>why it fails</em> to proof that it doesn't.</h1>
+  <p class="lead">No more jumping between the story, Setup, VS Code, the CLI, a spreadsheet of sandboxes and a Word template.
+    Here is each step, in the real app.</p>
+</div></section>
+
+<section class="first" style="padding-top:0"><div class="wrap">
+  <div class="frow">
+    <div class="ftext"><span class="label"><b>01</b> &nbsp;Understand</span><h2>The root cause, in plain English.</h2>
+      <p>Import the story from Jira, Azure DevOps or Copado. The AI reads the org – code, flows, fields and data – read-only, and tells you exactly where and why it fails.</p>
+      <ul class="dash"><li>Real records and code lines, not guesses</li><li>Nothing in the org changes</li><li>Ask follow-up questions beside every page</li></ul></div>
+    <figure class="shot"><button class="frame" type="button" aria-label="Enlarge: root cause"><picture><source srcset="assets/shots/02-root-cause.webp" type="image/webp"><img src="assets/shots/02-root-cause.jpg" alt="EagleDesk explaining the root cause of a story in plain English" width="1600" height="900" loading="lazy"></picture></button>
+      <figcaption><b>Fig. 2</b><span>The diagnosis names the class, the line and the records involved.</span></figcaption></figure>
+  </div>
+  <div class="frow">
+    <div class="ftext"><span class="label"><b>02</b> &nbsp;Fix</span><h2>Review the fix block by block.</h2>
+      <p>Every change comes with a plain-English note on what it does, next to the org's own version. Accept or reject each block – nothing is deployed without you.</p>
+      <ul class="dash"><li>Before and after for every file</li><li>Approve file by file</li><li>Read the whole original or proposed file</li></ul></div>
+    <figure class="shot"><button class="frame" type="button" aria-label="Enlarge: block-by-block review"><picture><source srcset="assets/shots/05-review.webp" type="image/webp"><img src="assets/shots/05-review.jpg" alt="Reviewing a proposed fix block by block in EagleDesk" width="1600" height="900" loading="lazy"></picture></button>
+      <figcaption><b>Fig. 3</b><span>Each block can be accepted or rejected on its own.</span></figcaption></figure>
+  </div>
+  <div class="frow">
+    <div class="ftext"><span class="label"><b>03</b> &nbsp;Prove</span><h2>Validate, deploy and prove it.</h2>
+      <p>Validate first with the tests you choose. Deploy with a backup of what was there, watch every step live, then run tests in each org and hand QA the evidence.</p>
+      <ul class="dash"><li>Typed confirmation for every org</li><li>Backup before every deploy</li><li>Word evidence document for QA and UAT</li></ul></div>
+    <figure class="shot"><button class="frame" type="button" aria-label="Enlarge: deployed with a backup"><picture><source srcset="assets/shots/07-deployed.webp" type="image/webp"><img src="assets/shots/07-deployed.jpg" alt="A deployment in EagleDesk with live progress, tests and a backup" width="1600" height="900" loading="lazy"></picture></button>
+      <figcaption><b>Fig. 4</b><span>Live progress, test results and the previous version backed up first.</span></figcaption></figure>
+  </div>
+  <div class="frow">
+    <div class="ftext"><span class="label ent"><b>04</b> &nbsp;Enterprise</span><h2>Built for your security review.</h2>
+      <p>EagleDesk Enterprise runs in your own AWS account with Amazon Bedrock. Everyone signs in with single sign-on and uses their own Salesforce login.</p>
+      <ul class="dash"><li>Okta, Entra ID, Google, Ping, Auth0, Cognito</li><li>Users, roles, permissions and audit log</li><li>Code and org data never leave your account</li></ul></div>
+    <figure class="shot"><button class="frame" type="button" aria-label="Enlarge: single sign-on"><picture><source srcset="assets/shots/09-sso.webp" type="image/webp"><img src="assets/shots/09-sso.jpg" alt="Single sign-on settings in EagleDesk Enterprise" width="1600" height="900" loading="lazy"></picture></button>
+      <figcaption><b>Fig. 5</b><span>Single sign-on over OpenID Connect, set up by the administrator.</span></figcaption></figure>
+  </div>
+</div></section>
+
+<section id="features" class="tint"><div class="wrap">
+  <div class="sec-head">
+    <div><span class="label">Features</span><h2>Everything for fixing a story.</h2></div>
+    <p>What is in the workbench, in both editions unless marked. <a class="more" href="pricing.html">What each plan includes</a></p>
+  </div>
+  <div class="flist">
+    <div class="key"><span class="num">01</span><div><h3>Review block by block</h3><p>Every change comes with a plain-English note, next to the org's own version. Accept or reject each block, approve file by file, or read the whole file with the changes highlighted.</p></div></div>
+    <div><span class="num">02</span><div><h3>Root cause in plain English</h3><p>The AI reads the org (read-only) – code, flows, fields, data – and explains what is wrong and why, before anything changes.</p></div></div>
+    <div><span class="num">03</span><div><h3>The whole story in 30 seconds</h3><p>Each story's overview leads with the problem, the root cause and the proposed fix, then the real state: files reviewed, alerts, validation, tests.</p></div></div>
+    <div><span class="num">04</span><div><h3>Ask AI beside every page</h3><p>Ask about your org without leaving what you're doing – it knows the class, Flow, object or query on screen.</p></div></div>
+    <div><span class="num">05</span><div><h3>Tests in every org</h3><p>Test cases written for the change and run by the AI – in the back end with data rolled back, or in the browser with screenshots – plus your Apex test classes.</p></div></div>
+    <div><span class="num">06</span><div><h3>Where is my code?</h3><p>One click checks every org on your path: which has this fix, which has an older version, which has someone else's later change.</p></div></div>
+    <div><span class="num">07</span><div><h3>Ready to promote</h3><p>Code deployed and every test passed? The story says so – and a filter shows every story waiting to move to the next org.</p></div></div>
+    <div><span class="num">08</span><div><h3>Evidence for QA and UAT</h3><p>A Word evidence document with steps, results and screenshots, ready to attach to the story. Story updates drafted from the work.</p></div></div>
+    <div><span class="num">09</span><div><h3>Clear to-dos</h3><p>Steps only you can do become a checklist with a click-by-click guide and an "Open in Salesforce" link to the exact page.</p></div></div>
+    <div><span class="num">10</span><div><h3>Validate and deploy safely</h3><p>Validate first or deploy straight away, with the tests you choose and a backup of what was there – to the orgs you allow.</p></div></div>
+    <div><span class="num">11</span><div><h3>Org tools built in</h3><p>Org Browser with an editor and coverage, SOQL, Org Compare, Data Loader, Seed Data, debug logs and Apex tests.</p></div></div>
+    <div><span class="num">12</span><div><h3>Users, roles and audit log <span class="ent-mark mono" style="font-size:12px">ENTERPRISE</span></h3><p>Everyone on the team with their own sign-in, profile and permissions, and a record of who did what.</p></div></div>
+  </div>
+</div></section>
+
+<section id="workspaces"><div class="wrap split">
+  <div>
+    <span class="label">Workspaces</span>
+    <h2>One workspace per client. Nothing crosses over.</h2>
+    <p class="sub">Consultants work for several clients at once. Each workspace has its own orgs, stories, AI conversations, notes, promotion path and work tracking connection.</p>
+  </div>
+  <ul class="dash" style="margin-top:0">
+    <li>Switch client in one click – every screen shows only that client's orgs and work</li>
+    <li>Share an org (like a Copado org) between workspaces when you need to</li>
+    <li>Its own Jira, Azure DevOps or Copado connection per workspace</li>
+    <li>Checked automatically: no workspace can open another's stories or orgs</li>
+  </ul>
+</div></section>
+
+<section id="tour" class="tint"><div class="wrap">
+  <div class="sec-head">
+    <div><span class="label">In the app</span><h2>From story to deployed fix.</h2></div>
+    <p>Screens from the real app, in order. Click any of them to see it full size. <a class="more" href="demo.html">Or watch it in motion</a></p>
+  </div>
+  <div class="gallery">
+    <figure class="shot"><button class="frame" type="button" aria-label="Enlarge: bring in the story"><picture><source srcset="assets/shots/01-import.webp" type="image/webp"><img src="assets/shots/01-import.jpg" alt="Importing a story into EagleDesk" width="1600" height="900" loading="lazy"></picture></button>
+      <figcaption><b>A</b><span>Bring in the story – from Jira, Azure DevOps or Copado, or paste the request.</span></figcaption></figure>
+    <figure class="shot"><button class="frame" type="button" aria-label="Enlarge: the proposed fix"><picture><source srcset="assets/shots/04-proposed.webp" type="image/webp"><img src="assets/shots/04-proposed.jpg" alt="The proposed fix explained step by step" width="1600" height="900" loading="lazy"></picture></button>
+      <figcaption><b>B</b><span>The proposed fix, explained – where the bug is and what each change does.</span></figcaption></figure>
+    <figure class="shot"><button class="frame" type="button" aria-label="Enlarge: validate before you deploy"><picture><source srcset="assets/shots/06-validate.webp" type="image/webp"><img src="assets/shots/06-validate.jpg" alt="Validating before a deployment" width="1600" height="900" loading="lazy"></picture></button>
+      <figcaption><b>C</b><span>Validate before you deploy – pick the tests, see every step, type the org name to confirm.</span></figcaption></figure>
+    <figure class="shot"><button class="frame" type="button" aria-label="Enlarge: users and profiles"><picture><source srcset="assets/shots/08-users.webp" type="image/webp"><img src="assets/shots/08-users.jpg" alt="Users and profiles in EagleDesk Enterprise" width="1600" height="900" loading="lazy"></picture></button>
+      <figcaption><b>D</b><span>Enterprise: users and profiles, each with their own sign-in and permissions.</span></figcaption></figure>
+    <figure class="shot"><button class="frame" type="button" aria-label="Enlarge: AI on Amazon Bedrock"><picture><source srcset="assets/shots/10-bedrock.webp" type="image/webp"><img src="assets/shots/10-bedrock.jpg" alt="AI connection through Amazon Bedrock" width="1600" height="900" loading="lazy"></picture></button>
+      <figcaption><b>E</b><span>Enterprise: the AI runs on Amazon Bedrock in your account – no AI keys.</span></figcaption></figure>
+    <figure class="shot"><button class="frame" type="button" aria-label="Enlarge: AWS Marketplace contract"><picture><source srcset="assets/shots/11-contract.webp" type="image/webp"><img src="assets/shots/11-contract.jpg" alt="Seats from the AWS Marketplace contract" width="1600" height="900" loading="lazy"></picture></button>
+      <figcaption><b>F</b><span>Enterprise: seats come straight from your AWS Marketplace contract.</span></figcaption></figure>
+  </div>
+</div></section>
+
+<section class="ink closing"><div class="wrap">
+  <h2>See it on a story of your own.</h2>
+  <div class="cta">
+    <a class="btn primary" href="https://try.eagledeskai.com/" data-goatcounter-click="try-product" data-goatcounter-title="Try it in your browser (product)">Try it in your browser</a>
+    <a class="btn" href="download.html">Download – 7-day trial</a>
+    <a class="more" href="demo.html#book">Book a team demo</a>
+  </div>
+</div></section>
+
+<!--@footer-->
+<footer><div class="wrap">
+  <div class="about"><a class="logo" href="./"><svg xmlns="http://www.w3.org/2000/svg" viewBox="146 236 516 263" role="img" aria-label="EagleDesk"><g><path fill="var(--eagle-deep)" fill-rule="evenodd" d="M150,240 L472,240 C522,240 566,262 592,298 C624,302 650,324 655,354 C658,374 653,390 647,402 C641,386 626,373 604,371 C574,368 545,378 529,398 C514,418 508,450 512,482 L412,362 C398,344 384,334 362,330 L262,314 C220,306 182,282 150,240 Z M428,276 L570,306 C556,307 546,311 540,317 C531,327 513,328 501,322 C492,317 487,309 483,302 Z"/><path fill="var(--eagle-deep)" d="M212,330 L344,350 C364,353 378,360 390,374 L413,400 L300,400 C264,388 236,362 212,330 Z"/><path fill="var(--eagle-light)" d="M302,425 L428,425 L490,495 Z"/></g></svg><span>Eagle<b>Desk</b><i class="logo-ai">AI</i><small>by Cloudeation</small></span></a>
+    <p style="margin-top:18px">Fix the Salesforce story. Prove it in every org. On top of the pipeline you already have.</p>
+    <p class="fine">Copado, Gearset, Jira, Azure DevOps and Salesforce are trademarks of their respective owners. EagleDesk is not affiliated with or endorsed by them.</p></div>
+  <div class="col"><h4>Product</h4><a href="product.html">How it works</a><a href="product.html#features">Features</a><a href="pricing.html">Editions &amp; pricing</a><a href="download.html">Download</a><a href="https://try.eagledeskai.com/">Try it in your browser</a><a href="https://aws.amazon.com/marketplace/pp/prodview-pjztsfbejlkoi">AWS Marketplace</a></div>
+  <div class="col"><h4>Learn</h4><a href="demo.html">Watch the demo</a><a href="demo.html#book">Book a team demo</a><a href="faq.html">FAQ</a><a href="https://www.youtube.com/@eagledeskapp">Video tutorials</a><a href="aws/eagledesk.yaml">CloudFormation template</a></div>
+  <div class="col"><h4>Support</h4><a href="support.html">Help center</a><a href="support.html#contact">Contact</a><a href="security.html">Security &amp; privacy</a></div>
+  <div class="col"><h4>Legal</h4><a href="terms.html">Terms of use</a><a href="privacy.html">Privacy policy</a><a href="chrome-privacy.html">Chrome extension privacy</a><a href="https://cloudeation.net">Cloudeation</a></div>
+  <div class="legal-line"><span>© <span class="yr">2026</span> Cloudeation Technologies LLC. All rights reserved.</span><span class="mono">EagleDesk 0.1.67 · Mac &amp; Windows · AWS</span></div>
+</div></footer>
+<dialog id="lb" class="lb" aria-label="Screenshot"><img alt=""></dialog>
+<script src="site.js?v=20261213h"></script>
+<!--/@footer-->
+</body>
+</html>

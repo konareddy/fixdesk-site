@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EagleDesk FAQ – questions, answered</title>
+<link rel="canonical" href="https://eagledeskai.com/faq.html">
+<meta name="description" content="Answers about EagleDesk: trying it in the browser, Personal vs Enterprise, buying on AWS Marketplace, where your data is kept, Copado and Gearset, the trial and billing.">
+<meta property="og:title" content="EagleDesk FAQ">
+<meta property="og:image" content="https://eagledeskai.com/assets/eagledesk-og.png">
+<!--@head-->
+<link rel="icon" href="assets/eagledesk.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+<link rel="stylesheet" href="style.css?v=20261213h">
+<!-- Visitor stats: GoatCounter (no cookies, no personal data) - pages, referrers, ad campaigns (utm_*), download clicks -->
+<script src="source.js?v=20261110"></script>
+<!-- Google Ads conversion tag: loads only after the visitor accepts the cookie banner (consent.js) -->
+<script src="consent.js?v=20261113"></script>
+<script data-goatcounter="https://eagledesk.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<!--/@head-->
+</head>
+<body>
+<!--@header-->
+<header class="nav"><div class="wrap">
+  <a class="logo" href="./"><svg xmlns="http://www.w3.org/2000/svg" viewBox="146 236 516 263" role="img" aria-label="EagleDesk"><g><path fill="var(--eagle-deep)" fill-rule="evenodd" d="M150,240 L472,240 C522,240 566,262 592,298 C624,302 650,324 655,354 C658,374 653,390 647,402 C641,386 626,373 604,371 C574,368 545,378 529,398 C514,418 508,450 512,482 L412,362 C398,344 384,334 362,330 L262,314 C220,306 182,282 150,240 Z M428,276 L570,306 C556,307 546,311 540,317 C531,327 513,328 501,322 C492,317 487,309 483,302 Z"/><path fill="var(--eagle-deep)" d="M212,330 L344,350 C364,353 378,360 390,374 L413,400 L300,400 C264,388 236,362 212,330 Z"/><path fill="var(--eagle-light)" d="M302,425 L428,425 L490,495 Z"/></g></svg><span>Eagle<b>Desk</b><i class="logo-ai">AI</i><small>by Cloudeation</small></span></a>
+  <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu">Menu</button>
+  <nav id="navMenu"><a href="product.html">Product</a><a href="pricing.html">Pricing</a><a href="demo.html">Demo</a><a href="security.html">Security</a><a href="faq.html" aria-current="page">FAQ</a><a href="support.html">Support</a>
+    <a class="btn small" href="download.html" data-goatcounter-click="download-nav" data-goatcounter-title="Download (menu)">Download</a>
+    <a class="btn primary small" href="https://try.eagledeskai.com/" data-goatcounter-click="try-nav" data-goatcounter-title="Try it free (menu)">Try it free</a>
+  </nav>
+</div></header>
+<!--/@header-->
+
+<section class="page-head"><div class="wrap">
+  <span class="label">FAQ</span>
+  <h1>Questions, <em>answered.</em></h1>
+  <p class="lead">Can't find yours? Write to <a href="support.html#contact">support</a> – we reply within one business day.</p>
+</div></section>
+
+<section class="first" style="padding-top:0"><div class="wrap narrow">
+  <h3 class="grp">Getting started</h3>
+  <div class="faq">
+    <details><summary>Can I try it without installing anything?</summary><p>Yes. Open <a href="https://try.eagledeskai.com/" data-goatcounter-click="try-faq" data-goatcounter-title="Try it in your browser (FAQ)">try.eagledeskai.com</a>, enter your email and you get your own private demo of EagleDesk in the browser within seconds: sample Salesforce stories to work through, a read-only sample org and 5 AI requests to see the root cause and the proposed fix. Nobody else sees your demo, and everything in it is deleted after a day. To use EagleDesk on your own orgs, download it for Mac or Windows (7-day free trial) or set up Enterprise in your AWS account.</p></details>
+    <details><summary>What do I need to run it?</summary><p>Personal: a Mac or Windows PC, the Salesforce CLI, and an AI assistant subscription that EagleDesk connects to on your computer. The setup guide inside the app checks each one for you. Enterprise: an AWS account with Amazon Bedrock access in your Region.</p></details>
+    <details><summary>How do workspaces work?</summary><p>A workspace keeps one client or project apart: its orgs, stories, AI conversations, notes, promotion path and work tracking connection. Pro includes unlimited workspaces.</p></details>
+  </div>
+
+  <h3 class="grp">Editions</h3>
+  <div class="faq">
+    <details><summary>What's the difference between Personal and Enterprise?</summary><p>The workbench is the same. Personal runs on one person's Mac or Windows PC with their own AI subscription. Enterprise runs in your company's own AWS account for the whole team: AI through Amazon Bedrock, single sign-on, each person's own Salesforce login, users and roles, and a shared database of stories, reviews and test evidence.</p></details>
+    <details><summary>How do we buy and set up Enterprise?</summary><p>Subscribe on <a href="https://aws.amazon.com/marketplace/pp/prodview-pjztsfbejlkoi">AWS Marketplace</a> for the number of users you need, monthly or yearly – it's billed on your AWS bill. Then deploy the CloudFormation template in your account (about 15 minutes) and sign in as the first administrator. The usage instructions on the listing walk through each step, and we help with the setup.</p></details>
+    <details><summary>Do we have to replace Copado, Gearset or DevOps Center?</summary><p>No. EagleDesk sits next to your pipeline. It imports stories from Copado, Jira or Azure DevOps, and your promotion path can use Copado, Gearset, DevOps Center, change sets or your own CI – EagleDesk tracks where the fix is and how its tests went in each org.</p></details>
+    <details><summary>Why not just use an AI coding assistant myself?</summary><p>You can – EagleDesk uses one too. What it adds is the finished workflow around it: a plain-English note for every change block, accept or reject block by block, approval before anything touches an org, tests that roll their data back, evidence QA can sign off, and a view of every org on your promotion path. Building that yourself takes far longer than a story.</p></details>
+  </div>
+
+  <h3 class="grp">Your data and your orgs</h3>
+  <div class="faq">
+    <details><summary>Does EagleDesk change my org on its own?</summary><p>No. The AI reads the org read-only. Code changes are proposed for your review and only deployed when you approve and start the deployment. Any other change the AI wants to make in an org waits for your approval.</p></details>
+    <details><summary>Where is my data kept?</summary><p>Personal: on your computer. EagleDesk runs locally; stories, attachments, test evidence and backups are stored in your own data folder. Salesforce logins use the Salesforce CLI on your machine, and Jira / Azure DevOps tokens are kept in your system's secure password store. Enterprise: in your own AWS account.</p></details>
+    <details><summary>Does Enterprise send our data to Cloudeation?</summary><p>No. Enterprise runs entirely in your AWS account – the server, database, files and backups – and the AI runs through Amazon Bedrock in your account and Region. Your code, org data and conversations never leave it; EagleDesk only checks your AWS Marketplace contract through AWS License Manager.</p></details>
+  </div>
+
+  <h3 class="grp">Trial and billing</h3>
+  <div class="faq">
+    <details><summary>What happens after the 7-day trial?</summary><p>If you subscribe, nothing changes. If you don't, EagleDesk becomes read-only: you can still look at your stories, history and evidence and browse your orgs, but nothing can be changed and the AI switches off. Everything is kept – subscribe any time to switch it all back on.</p></details>
+    <details><summary>Is there a yearly plan?</summary><p>Yes: $149 a year instead of $14.99 a month – about two months free. Both plans include unlimited workspaces.</p></details>
+    <details><summary>Can I cancel any time?</summary><p>Yes. The subscription is monthly (or yearly if you choose). Your data stays on your computer either way.</p></details>
+  </div>
+</div></section>
+
+<!--@footer-->
+<footer><div class="wrap">
+  <div class="about"><a class="logo" href="./"><svg xmlns="http://www.w3.org/2000/svg" viewBox="146 236 516 263" role="img" aria-label="EagleDesk"><g><path fill="var(--eagle-deep)" fill-rule="evenodd" d="M150,240 L472,240 C522,240 566,262 592,298 C624,302 650,324 655,354 C658,374 653,390 647,402 C641,386 626,373 604,371 C574,368 545,378 529,398 C514,418 508,450 512,482 L412,362 C398,344 384,334 362,330 L262,314 C220,306 182,282 150,240 Z M428,276 L570,306 C556,307 546,311 540,317 C531,327 513,328 501,322 C492,317 487,309 483,302 Z"/><path fill="var(--eagle-deep)" d="M212,330 L344,350 C364,353 378,360 390,374 L413,400 L300,400 C264,388 236,362 212,330 Z"/><path fill="var(--eagle-light)" d="M302,425 L428,425 L490,495 Z"/></g></svg><span>Eagle<b>Desk</b><i class="logo-ai">AI</i><small>by Cloudeation</small></span></a>
+    <p style="margin-top:18px">Fix the Salesforce story. Prove it in every org. On top of the pipeline you already have.</p>
+    <p class="fine">Copado, Gearset, Jira, Azure DevOps and Salesforce are trademarks of their respective owners. EagleDesk is not affiliated with or endorsed by them.</p></div>
+  <div class="col"><h4>Product</h4><a href="product.html">How it works</a><a href="product.html#features">Features</a><a href="pricing.html">Editions &amp; pricing</a><a href="download.html">Download</a><a href="https://try.eagledeskai.com/">Try it in your browser</a><a href="https://aws.amazon.com/marketplace/pp/prodview-pjztsfbejlkoi">AWS Marketplace</a></div>
+  <div class="col"><h4>Learn</h4><a href="demo.html">Watch the demo</a><a href="demo.html#book">Book a team demo</a><a href="faq.html">FAQ</a><a href="https://www.youtube.com/@eagledeskapp">Video tutorials</a><a href="aws/eagledesk.yaml">CloudFormation template</a></div>
+  <div class="col"><h4>Support</h4><a href="support.html">Help center</a><a href="support.html#contact">Contact</a><a href="security.html">Security &amp; privacy</a></div>
+  <div class="col"><h4>Legal</h4><a href="terms.html">Terms of use</a><a href="privacy.html">Privacy policy</a><a href="chrome-privacy.html">Chrome extension privacy</a><a href="https://cloudeation.net">Cloudeation</a></div>
+  <div class="legal-line"><span>© <span class="yr">2026</span> Cloudeation Technologies LLC. All rights reserved.</span><span class="mono">EagleDesk 0.1.67 · Mac &amp; Windows · AWS</span></div>
+</div></footer>
+<dialog id="lb" class="lb" aria-label="Screenshot"><img alt=""></dialog>
+<script src="site.js?v=20261213h"></script>
+<!--/@footer-->
+</body>
+</html>
